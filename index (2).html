@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>TelphaVastra — Fashion &amp; More</title>
+<meta name="description" content="TelphaVastra — Premium Indian fashion. Shop Sarees, Kurtis, Lehengas, Western Wear &amp; more."/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+<link rel="stylesheet" href="style (1).css"/>
+</head>
+<body>
+
+<!-- =============================================
+     TOP STRIP (TELPHAVASTRA PROFESSIONAL)
+============================================= -->
+<div class="tstrip">
+  <div style="display:flex;align-items:center;gap:1.2rem;">
+    <a href="tel:+917559225557"><i class="bi bi-telephone-fill"></i> +91 75592 25557</a>
+    <a href="mailto:telphatech@gmail.com"><i class="bi bi-envelope-fill"></i> telphatech@gmail.com</a>
+  </div>
+  <div style="display:flex;align-items:center;gap:1rem;">
+    <div class="tsoc">
+      <a class="ig" href="#"><i class="bi bi-instagram"></i></a>
+      <a class="fb" href="#"><i class="bi bi-facebook"></i></a>
+      <a class="pi" href="#"><i class="bi bi-pinterest"></i></a>
+      <a class="yt" href="#"><i class="bi bi-youtube"></i></a>
+      <a class="tw" href="#"><i class="bi bi-twitter-x"></i></a>
+      <a class="wa" href="#"><i class="bi bi-whatsapp"></i></a>
+    </div>
+    <span style="opacity:.25;color:#fff">|</span>
+    <a href="https://telphatech.com" target="_blank"><i class="bi bi-globe2"></i> telphatech.com</a>
+  </div>
+</div>
+
+<!-- =============================================
+     NAVBAR — MEESHO STYLE (white bg, logo | search | actions)
+============================================= -->
+<header class="main-header" id="mainHeader">
+  <nav id="mainNav" style="position:relative">
+    <div class="nav-main">
+      <a href="#" class="brand">Telpha<em>Vastra</em></a>
+
+      <ul class="nlinks">
+        <li><a href="../index.html"><i class="bi bi-house-heart ic-home"></i> Home</a></li>
+        <li class="has-dd">
+          <a href="#"><i class="bi bi-bag-heart ic-shop"></i> Shop <i class="bi bi-chevron-down" style="font-size:9px;opacity:.45;margin-left:2px"></i></a>
+          <div class="dd">
+            <a href="#"><i class="bi bi-stars"></i> New Arrivals</a>
+            <a href="#"><i class="bi bi-person-dress"></i> Women</a>
+            <a href="#"><i class="bi bi-person-standing"></i> Men</a>
+            <a href="#"><i class="bi bi-hearts"></i> Kids</a>
+            <a href="#"><i class="bi bi-gem"></i> Festive</a>
+            <a href="#"><i class="bi bi-handbag"></i> Accessories</a>
+          </div>
+        </li>
+        <li class="has-dd">
+          <a href="../index.html#heritage-showcase"><i class="bi bi-grid-1x2 ic-col"></i> Collections <i class="bi bi-chevron-down" style="font-size:9px;opacity:.45;margin-left:2px"></i></a>
+          <div class="dd">
+            <a href="#"><i class="bi bi-flower1"></i> Kurtas</a>
+            <a href="#"><i class="bi bi-droplet-half"></i> Sarees</a>
+            <a href="#"><i class="bi bi-sun"></i> Lehengas</a>
+            <a href="#"><i class="bi bi-lightning-charge"></i> Western</a>
+          </div>
+        </li>
+        <li><a href="../index.html#sale-spotlight"><i class="bi bi-fire ic-sale"></i> Sale</a></li>
+        <li><a href="../index.html#newsletter-section"><i class="bi bi-headset ic-cont"></i> Contact</a></li>
+      </ul>
+
+      <div class="nctrl">
+        <button class="ibtn s" title="Search" onclick="toggleSearch()"><i class="bi bi-search"></i></button>
+
+        <button class="gpill ai-pill" onclick="alert('AI Trial Studio — Virtual Try-On!')">
+          <i class="bi bi-magic"></i> AI Try-On
+        </button>
+        <button class="gpill cp-pill" onclick="openW()">
+          <i class="bi bi-gift"></i> Win Coupon
+        </button>
+
+        <div class="ndiv"></div>
+
+        <select class="lsel">
+          <option>EN</option><option>हिं</option><option>मर</option><option>GJ</option>
+        </select>
+
+        <button class="ibtn w" title="Wishlist"><i class="bi bi-heart"></i></button>
+        <button class="ibtn c" title="Cart" style="position:relative">
+          <i class="bi bi-bag"></i><span class="cbadge" id="cBadge">0</span>
+        </button>
+        <button class="ibtn th" title="Theme" id="tBtn" onclick="toggleT()">
+          <i class="bi bi-moon-stars" id="tIco"></i>
+        </button>
+
+        <div class="ndiv"></div>
+
+        <button class="auth-btn" title="Login / Register" onclick="alert('Login & Register!')">
+          <i class="bi bi-person-plus-fill"></i>
+        </button>
+
+        <div class="prof-wrap">
+          <div class="prof-icon"><i class="bi bi-person-fill"></i></div>
+          <div class="prof-dd">
+            <div class="pinfo">
+              <div class="pname">Priya Sharma</div>
+              <div class="pemail">priya@email.com</div>
+            </div>
+            <a href="#" class="pda p1"><i class="bi bi-person-circle"></i> My Profile</a>
+            <a href="#" class="pda p2"><i class="bi bi-bag-heart"></i> My Orders</a>
+            <a href="#" class="pda p3"><i class="bi bi-heart-pulse"></i> Wishlist</a>
+            <a href="#" class="pda p4"><i class="bi bi-geo-alt"></i> Addresses</a>
+            <a href="#" class="pda p5"><i class="bi bi-ticket-perforated"></i> My Coupons</a>
+            <a href="#" class="pda p6"><i class="bi bi-magic"></i> AI Trial Studio</a>
+            <a href="#" class="pda p7"><i class="bi bi-star-fill"></i> Rewards</a>
+            <a href="#" class="pda p8"><i class="bi bi-gear"></i> Settings</a>
+            <button class="logout" onclick="alert('Logged out!')"><i class="bi bi-box-arrow-right"></i> Log Out</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Search Bar Dropdown (Synced with index.html) -->
+    <div id="searchContainer" class="search-dropdown-wrap hidden">
+      <div class="search-inner">
+        <form class="search-form" onsubmit="event.preventDefault(); handleGlobalSearch();">
+          <div class="search-input-group">
+            <i class="fa-solid fa-search search-icon" style="color: var(--primary);"></i>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search sarees, fabrics, kurtas..."
+              class="search-input"
+              autocomplete="off"
+            >
+          </div>
+          <button type="submit" class="search-submit-btn">Search</button>
+          <button type="button" class="search-close-btn" onclick="closeSearch()">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =============================================
+       CATEGORY NAV — MYNTRA STYLE
+  ============================================= -->
+  <nav class="cat-navbar" id="catNavbar">
+    <div class="cat-nav-inner">
+      <!-- Popular -->
+      <div class="cat-item"><a href="#" class="cat-link">Popular</a></div>
+
+      <!-- WOMEN ETHNIC (Kurti, Saree & Lehenga) -->
+      <div class="cat-item has-mega">
+        <a href="#" class="cat-link">Kurti, Saree &amp; Lehenga</a>
+        <!-- <div class="mega-dropdown mega-two-panel">
+          <div class="mega-left">
+            <div class="mega-left-item active" data-panel="ms-ethnic">Ethnic Wear</div>
+            <div class="mega-left-item" data-panel="ms-ethnic-bot">Ethnic Bottoms</div>
+            <div class="mega-left-item" data-panel="ms-kurta">Kurta Sets</div>
+            <div class="mega-left-item" data-panel="ms-dupatta">Dupatta Sets</div>
+            <div class="mega-left-item" data-panel="ms-suits">Suits &amp; Dress Material</div>
+          </div>
+          <div class="mega-panels">
+            <div class="mega-panel active" id="panel-ms-ethnic">
+              <div class="mega-col"><h4>Ethnic Wear</h4>
+                <a href="#" data-fc="Ethnic">Sarees</a>
+                <a href="#" data-fc="Ethnic">Kurtas &amp; Kurtis</a>
+                <a href="#">Dress Material</a>
+                <a href="#">Lehenga Choli</a>
+                <a href="#">Blouse</a>
+                <a href="#">Gowns</a>
+                <a href="#">Dupattas</a>
+              </div>
+            </div>
+            <div class="mega-panel" id="panel-ms-ethnic-bot">
+              <div class="mega-col"><h4>Ethnic Bottoms</h4>
+                <a href="#">Leggings &amp; Churidars</a>
+                <a href="#">Palazzos</a>
+                <a href="#">Shararas</a>
+                <a href="#">Salwars &amp; Patiala</a>
+                <a href="#">Dhoti Pants</a>
+                <a href="#">Ethnic Trousers</a>
+                <a href="#">Saree Shapewear &amp; Petticoats</a>
+              </div>
+            </div>
+            <div class="mega-panel" id="panel-ms-kurta">
+              <div class="mega-col"><h4>Kurta Sets</h4>
+                <a href="#">All Kurta Sets</a>
+                <a href="#">Kurta Palazzo Sets</a>
+                <a href="#">Sharara Sets</a>
+                <a href="#">Anarkali Kurta Sets</a>
+                <a href="#">Cotton Kurta Sets</a>
+              </div>
+            </div>
+            <div class="mega-panel" id="panel-ms-dupatta">
+              <div class="mega-col"><h4>Dupatta Sets</h4>
+                <a href="#">All Dupatta Sets</a>
+                <a href="#">Cotton Sets</a>
+                <a href="#">Rayon Sets</a>
+              </div>
+            </div>
+            <div class="mega-panel" id="panel-ms-suits">
+              <div class="mega-col"><h4>Suits &amp; Dress Material</h4>
+                <a href="#">All Dress Materials</a>
+                <a href="#">Pakistani Dress Materials</a>
+                <a href="#">Cotton Dress Materials</a>
+                <a href="#">Patiala Dress Materials</a>
+                <a href="#">Banarasi Dress Materials</a>
+                <a href="#">Party Wear Dress Materials</a>
+              </div>
+            </div>
+          </div>
+        </div> -->
+  <div class="mega-dropdown">
+    <div class="mega-inner">
+    <div class="mega-col">
+      <h4>Ethnic Wear</h4>
+      <a>Sarees</a>
+      <a>Kurtas & Kurtis</a>
+      <a>Dress Material</a>
+      <a>Lehenga Choli</a>
+      <a>Blouse</a>
+      <a>Gowns</a>
+      <a>Dupattas</a>
+    </div>
+    <div class="mega-col">
+      <h4>Ethnic Bottoms</h4>
+      <a>Leggings</a>
+      <a>Palazzos</a>
+      <a>Shararas</a>
+      <a>Salwars</a>
+      <a>Dhoti Pants</a>
+    </div>
+    <div class="mega-col">
+      <h4>Kurta Sets</h4>
+      <a>All Kurta Sets</a>
+      <a>Palazzo Sets</a>
+      <a>Sharara Sets</a>
+      <a>Anarkali Sets</a>
+    </div>
+    <div class="mega-col">
+      <h4>Dupatta Sets</h4>
+      <a>Cotton Sets</a>
+      <a>Rayon Sets</a>
+    </div>
+  </div>
+</div>
+      </div>
+
+    <!-- WOMEN WESTERN — Meesho screenshot (Topwear | Bottom Wear | Winterwear | Plus Size) -->
+  <div class="cat-item has-mega">
+      <a href="#" class="cat-link">Women Western</a>
+      <div class="mega-dropdown">
+        <div class="mega-inner">
+          <div class="mega-col">
+            <h4>Topwear</h4>
+            <a href="#">All Topwear</a>
+            <a href="#">Tops &amp; Tunics</a>
+            <a href="#">Dresses</a>
+            <a href="#">T-shirts</a>
+            <a href="#">Gowns</a>
+            <a href="#">Tops &amp; Bottom Sets</a>
+            <a href="#">Shirts</a>
+            <a href="#">Jumpsuits</a>
+            <a href="#">New Trends</a>
+          </div>
+          <div class="mega-col">
+            <h4>Bottom Wear</h4>
+            <a href="#">All Bottomwear</a>
+            <a href="#" data-fc="Jeans">Jeans &amp; Jeggings</a>
+            <a href="#">Palazzos</a>
+            <a href="#">Trousers &amp; Pants</a>
+            <a href="#">Leggings</a>
+            <a href="#">Shorts &amp; Skirts</a>
+          </div>
+          <div class="mega-col">
+            <h4>Winterwear</h4>
+            <a href="#" data-fc="Jackets">Jackets</a>
+            <a href="#" data-fc="Sweatshirts">Sweatshirts</a>
+            <a href="#">Sweaters</a>
+            <a href="#">Capes, Shrug &amp; Ponchos</a>
+            <a href="#">Coats</a>
+            <a href="#">Blazers &amp; Waistcoats</a>
+          </div>
+          <div class="mega-col">
+            <h4>Lingerie & Sleepwear</h4>
+            <a href="#">Bras</a>
+            <a href="#">Panties</a>
+            <a href="#">Lingerie Sets</a>
+            <a href="#">Night Dresses & Nighties</a>
+            <a href="#">Shapewear</a>
+            <a href="#">Camisoles & Slips</a>
+          </div>
+          <div class="mega-col">
+            <h4>Plus Size</h4>
+            <a href="#">Plus Size - Dresses &amp; Gowns</a>
+            <a href="#">Plus Size - Tops &amp; Tees</a>
+            <a href="#">Plus size - Bottomwear</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LINGERIE -->
+    <!-- <div class="cat-item"><a href="#" class="cat-link">Lingerie</a></div> -->
+
+    <!-- MEN -->
+    <!-- <div class="cat-item has-mega">
+      <a href="#" class="cat-link">Men</a>
+      <div class="mega-dropdown mega-two-panel">
+        <div class="mega-left">
+          <div class="mega-left-item active" data-panel="mn-top">Top Wear</div>
+          <div class="mega-left-item" data-panel="mn-bot">Bottom Wear</div>
+          <div class="mega-left-item" data-panel="mn-eth">Ethnic Wear</div>
+          <div class="mega-left-item" data-panel="mn-inner">Innerwear</div>
+          <div class="mega-left-item" data-panel="mn-sports">Sports Wear</div>
+          <div class="mega-left-item" data-panel="mn-night">Night Wear</div>
+          <div class="mega-left-item" data-panel="mn-winter">Winter Wear</div>
+          <div class="mega-left-item" data-panel="mn-combo">Combo Store</div>
+        </div>
+        <div class="mega-panels">
+          <div class="mega-panel active" id="panel-mn-top">
+            <div class="mega-col"><h4>Top Wear</h4>
+              <a href="#" data-fc="T-Shirts">Summer T-Shirts</a>
+              <a href="#" data-fc="Shirts">Shirts</a>
+              <a href="#">T-Shirts Combos</a>
+              <a href="#">Polos &amp; Collar T-Shirts</a>
+            </div>
+          </div>
+          <div class="mega-panel" id="panel-mn-bot">
+            <div class="mega-col"><h4>Bottom Wear</h4>
+              <a href="#" data-fc="Jeans">Jeans</a>
+              <a href="#" data-fc="Trousers">Cargos / Trousers</a>
+              <a href="#">Dhotis / Lungis</a>
+              <a href="#" data-fc="Shorts">Shorts</a>
+            </div>
+          </div>
+          <div class="mega-panel" id="panel-mn-eth">
+            <div class="mega-col"><h4>Ethnic Wear</h4>
+              <a href="#" data-fc="Ethnic">Kurtas</a>
+              <a href="#">Kurta Sets</a>
+              <a href="#">Nehru Jacket</a>
+              <a href="#">Sherwanis</a>
+            </div>
+          </div>
+          <div class="mega-panel" id="panel-mn-inner">
+            <div class="mega-col"><h4>Innerwear</h4>
+              <a href="#">Vests</a><a href="#">Briefs</a>
+              <a href="#">Boxers</a><a href="#">Innerwear Combo</a>
+            </div>
+          </div>
+          <div class="mega-panel" id="panel-mn-sports">
+            <div class="mega-col"><h4>Sports Wear</h4>
+              <a href="#" data-fc="Trousers">Trackpants</a>
+              <a href="#">Tracksuits</a>
+              <a href="#" data-fc="T-Shirts">Gym T-Shirts</a>
+            </div>
+          </div>
+          <div class="mega-panel" id="panel-mn-night">
+            <div class="mega-col"><h4>Night Wear</h4>
+              <a href="#">Pyjamas</a><a href="#">Night Shorts</a>
+              <a href="#">Nightsuits</a>
+            </div>
+          </div>
+          <div class="mega-panel" id="panel-mn-winter">
+            <div class="mega-col"><h4>Winter Wear</h4>
+              <a href="#">Shrugs</a>
+              <a href="#" data-fc="Jackets">Jackets</a>
+              <a href="#" data-fc="Sweatshirts">Sweatshirts</a>
+              <a href="#">Thermal Wear</a>
+            </div>
+          </div>
+          <div class="mega-panel" id="panel-mn-combo">
+            <div class="mega-col"><h4>Combo Store</h4>
+              <a href="#">Rakhi Specials</a>
+              <a href="#">Shirts Combo</a>
+              <a href="#">Innerwear Combo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+
+
+   <div class="cat-item has-mega">
+  <a href="#" class="cat-link">Men</a>
+
+  <div class="mega-dropdown">
+    <div class="mega-inner">
+
+      <div class="mega-col">
+        <h4>Top Wear</h4>
+        <a href="#">Summer T-Shirts</a>
+        <a href="#">Shirts</a>
+        <a href="#">T-Shirts Combos</a>
+        <a href="#">Polos & Collar T-Shirts</a>
+      </div>
+
+      <div class="mega-col">
+        <h4>Bottom Wear</h4>
+        <a href="#">Jeans</a>
+        <a href="#">Cargos / Trousers</a>
+        <a href="#">Dhotis / Lungis</a>
+        <a href="#">Shorts</a>
+      </div>
+
+      <div class="mega-col">
+        <h4>Ethnic Wear</h4>
+        <a href="#">Kurtas</a>
+        <a href="#">Kurta Sets</a>
+        <a href="#">Nehru Jacket</a>
+        <a href="#">Sherwanis</a>
+      </div>
+
+      <div class="mega-col">
+        <h4>Innerwear</h4>
+        <a href="#">Vests</a>
+        <a href="#">Briefs</a>
+        <a href="#">Boxers</a>
+        <a href="#">Innerwear Combo</a>
+      </div>
+
+      <div class="mega-col">
+        <h4>Sports Wear</h4>
+        <a href="#">Trackpants</a>
+        <a href="#">Tracksuits</a>
+        <a href="#">Gym T-Shirts</a>
+      </div>
+
+      <div class="mega-col">
+        <h4>Night Wear</h4>
+        <a href="#">Pyjamas</a>
+        <a href="#">Night Shorts</a>
+        <a href="#">Nightsuits</a>
+      </div>
+      <div class="mega-col">
+        <h4>Winter Wear</h4>
+        <a href="#">Shrugs</a>
+        <a href="#">Jackets</a>
+        <a href="#">Sweatshirts</a>
+        <a href="#">Thermal Wear</a>
+      </div>
+      <div class="mega-col">
+        <h4>Combo Store</h4>
+        <a href="#">Rakhi Specials</a>
+        <a href="#">Shirts Combo</a>
+        <a href="#">Innerwear Combo</a>
+      </div>
+    </div>
+  </div>
+</div> 
+    <!-- KIDS & TOYS -->
+    <div class="cat-item has-mega">
+      <a href="#" class="cat-link">Kids &amp; Toys</a>
+      <div class="mega-dropdown">
+        <div class="mega-inner">
+          <div class="mega-col">
+            <h4>Girls</h4>
+            <a href="#">Frocks &amp; Dresses</a>
+            <a href="#">Tops &amp; T-Shirts</a>
+            <a href="#">Jeans &amp; Bottoms</a>
+          </div>
+          <div class="mega-col">
+            <h4>Boys</h4>
+            <a href="#">T-Shirts &amp; Polos</a>
+            <a href="#">Jeans &amp; Pants</a>
+            <a href="#">Shirts</a>
+          </div>
+          <div class="mega-col">
+            <h4>Babies</h4>
+            <a href="#">Rompers</a>
+            <a href="#">Clothing Sets</a>
+            <a href="#">Nightwear</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+</header>
+
+<!-- Mobile overlay + drawer -->
+<div class="mob-overlay" id="mobOverlay"></div>
+<div class="mob-menu" id="mobMenu">
+  <div class="mob-menu-header">
+    <span class="mob-logo">Telpha<em>Vastra</em></span>
+    <button id="mobClose"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="mob-profile-row">
+    <i class="bi bi-person-circle"></i>
+    <div><div class="mob-hello">Hello, User!</div><a href="#" class="mob-login">Login / Sign Up</a></div>
+  </div>
+  <ul class="mob-nav-list">
+    <li><a href="#">Popular</a></li>
+    <li class="mob-active"><a href="#">Kurti, Saree &amp; Lehenga</a></li>
+    <li><a href="#">Women Western</a></li>
+    <li><a href="#">Lingerie</a></li>
+    <li><a href="#">Men</a></li>
+    <li><a href="#">Kids &amp; Toys</a></li>
+  </ul>
+</div>
+
+<!-- =============================================
+     BREADCRUMB
+============================================= -->
+<div class="breadcrumb-bar">
+  <div class="breadcrumb-inner">
+    <a href="#">Home</a><i class="bi bi-chevron-right"></i>
+    <a href="#">Women</a><i class="bi bi-chevron-right"></i>
+    <span>Clothing &amp; Accessories</span>
+  </div>
+</div>
+
+<!-- Active Filters Bar -->
+<div class="active-filters-bar" id="activeFiltersBar" style="display:none;">
+  <div class="af-inner">
+    <span class="af-label">Active Filters:</span>
+    <div class="af-tags" id="afTags"></div>
+    <button class="af-clear" id="afClearAll">Clear All</button>
+  </div>
+</div>
+<!-- =============================================
+     MAIN LAYOUT: Sidebar + Products
+============================================= -->
+<div class="shop-layout">
+
+  <!-- ========== SIDEBAR ========== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h3><i class="bi bi-sliders"></i> Filters</h3>
+      <button class="clear-all-btn" id="clearAllBtn">CLEAR ALL</button>
+    </div>
+
+    <!-- Categories -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-cat">
+        <span><i class="bi bi-tag-fill fc-icon" style="color:#A63D32"></i> CATEGORIES</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-cat">
+        <div class="filter-tree-parent" data-toggle="f-cat-clothing">
+          <i class="bi bi-chevron-down tree-arr"></i> Clothing &amp; Accessories
+        </div>
+        <div class="filter-tree-children" id="f-cat-clothing">
+          <label class="f-opt"><input type="checkbox" value="T-Shirts" class="cat-filter"/> T-Shirts &amp; Polos</label>
+          <label class="f-opt"><input type="checkbox" value="Shirts" class="cat-filter"/> Casual Shirts</label>
+          <label class="f-opt"><input type="checkbox" value="Jeans" class="cat-filter"/> Jeans</label>
+          <label class="f-opt"><input type="checkbox" value="Trousers" class="cat-filter"/> Trousers</label>
+          <label class="f-opt"><input type="checkbox" value="Jackets" class="cat-filter"/> Jackets</label>
+          <label class="f-opt"><input type="checkbox" value="Sweatshirts" class="cat-filter"/> Sweatshirts &amp; Hoodies</label>
+          <label class="f-opt"><input type="checkbox" value="Shorts" class="cat-filter"/> Shorts</label>
+          <label class="f-opt"><input type="checkbox" value="Ethnic" class="cat-filter"/> Ethnic Wear</label>
+          <label class="f-opt"><input type="checkbox" value="Sarees" class="cat-filter"/> Sarees</label>
+          <label class="f-opt"><input type="checkbox" value="Kurtis" class="cat-filter"/> Kurtis</label>
+          <label class="f-opt"><input type="checkbox" value="Lehenga" class="cat-filter"/> Lehengas</label>
+          <label class="f-opt"><input type="checkbox" value="Dresses" class="cat-filter"/> Dresses</label>
+          <label class="f-opt"><input type="checkbox" value="Dupatta Sets" class="cat-filter"/> Dupatta Sets</label>
+          <label class="f-opt"><input type="checkbox" value="Dupattas" class="cat-filter"/> Dupattas</label>
+          <label class="f-opt"><input type="checkbox" value="Ethnic Skirts" class="cat-filter"/> Ethnic Skirts</label>
+          <label class="f-opt"><input type="checkbox" value="Gowns" class="cat-filter"/> Gowns</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gender -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-gender">
+        <span><i class="bi bi-people-fill fc-icon" style="color:#ec4899"></i> GENDER</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-gender">
+        <div class="gender-pills">
+          <button class="g-pill" data-g="Boys">Boys</button>
+          <button class="g-pill" data-g="Girls">Girls</button>
+          <button class="g-pill active" data-g="Women">Women</button>
+          <button class="g-pill" data-g="Men">Men</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Brand -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-brand">
+        <span><i class="bi bi-stars fc-icon" style="color:#f59e0b"></i> BRAND</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-brand">
+        <div class="brand-search-row">
+          <i class="bi bi-search"></i>
+          <input type="text" id="brandSearch" placeholder="Search Brand"/>
+        </div>
+        <div id="brandList">
+          <label class="f-opt"><input type="checkbox" value="TelphaVastra" class="brand-filter"/> TelphaVastra</label>
+          <label class="f-opt"><input type="checkbox" value="Libas" class="brand-filter"/> Libas</label>
+          <label class="f-opt"><input type="checkbox" value="Biba" class="brand-filter"/> Biba</label>
+          <label class="f-opt"><input type="checkbox" value="W" class="brand-filter"/> W for Woman</label>
+          <label class="f-opt"><input type="checkbox" value="Anouk" class="brand-filter"/> Anouk</label>
+          <label class="f-opt"><input type="checkbox" value="Global Desi" class="brand-filter"/> Global Desi</label>
+          <label class="f-opt"><input type="checkbox" value="Sangria" class="brand-filter"/> Sangria</label>
+          <label class="f-opt"><input type="checkbox" value="Rangmanch" class="brand-filter"/> Rangmanch</label>
+          <label class="f-opt"><input type="checkbox" value="Nike" class="brand-filter"/> Nike</label>
+          <label class="f-opt"><input type="checkbox" value="Adidas" class="brand-filter"/> Adidas</label>
+          <label class="f-opt"><input type="checkbox" value="Levis" class="brand-filter"/> Levi's</label>
+          <label class="f-opt"><input type="checkbox" value="HM" class="brand-filter"/> H&amp;M</label>
+          <label class="f-opt"><input type="checkbox" value="Zara" class="brand-filter"/> Zara</label>
+        </div>
+        <button class="show-more-btn" id="showMoreBrands">+ 20 more brands</button>
+      </div>
+    </div>
+
+    <!-- Color -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-color">
+        <span><i class="bi bi-palette-fill fc-icon" style="color:#8b5cf6"></i> COLOR</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-color">
+        <div class="color-grid">
+          <div class="col-swatch" data-color="Black"><div class="col-circle" style="background:#1a1a1a;"></div><span>Black</span></div>
+          <div class="col-swatch" data-color="White"><div class="col-circle" style="background:#fff;border:1.5px solid #ddd;"></div><span>White</span></div>
+          <div class="col-swatch" data-color="Red"><div class="col-circle" style="background:#e53935;"></div><span>Red</span></div>
+          <div class="col-swatch" data-color="Blue"><div class="col-circle" style="background:#1976d2;"></div><span>Blue</span></div>
+          <div class="col-swatch" data-color="Green"><div class="col-circle" style="background:#388e3c;"></div><span>Green</span></div>
+          <div class="col-swatch" data-color="Yellow"><div class="col-circle" style="background:#f9a825;"></div><span>Yellow</span></div>
+          <div class="col-swatch" data-color="Pink"><div class="col-circle" style="background:#e91e63;"></div><span>Pink</span></div>
+          <div class="col-swatch" data-color="Maroon"><div class="col-circle" style="background:#A63D32;"></div><span>Maroon</span></div>
+          <div class="col-swatch" data-color="Grey"><div class="col-circle" style="background:#9e9e9e;"></div><span>Grey</span></div>
+          <div class="col-swatch" data-color="Orange"><div class="col-circle" style="background:#ff6f00;"></div><span>Orange</span></div>
+          <div class="col-swatch" data-color="Navy"><div class="col-circle" style="background:#283593;"></div><span>Navy</span></div>
+          <div class="col-swatch" data-color="Beige"><div class="col-circle" style="background:#E8DCCB;border:1.5px solid #ddd;"></div><span>Beige</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Size -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-size">
+        <span><i class="bi bi-rulers fc-icon" style="color:#0ea5e9"></i> SIZE</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-size">
+        <div class="size-pills">
+          <button class="s-pill" data-size="XS">XS</button>
+          <button class="s-pill" data-size="S">S</button>
+          <button class="s-pill" data-size="M">M</button>
+          <button class="s-pill" data-size="L">L</button>
+          <button class="s-pill" data-size="XL">XL</button>
+          <button class="s-pill" data-size="XXL">XXL</button>
+          <button class="s-pill s-pill-wide" data-size="Free Size">Free Size</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Price -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-price">
+        <span><i class="bi bi-currency-rupee fc-icon" style="color:#10b981"></i> PRICE</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-price">
+        <div class="price-disp">
+          <span>₹<strong id="priceMinDisp">100</strong></span>
+          <span>₹<strong id="priceMaxDisp">5000</strong></span>
+        </div>
+        <div class="price-slider-wrap">
+          <div class="price-track"><div class="price-fill" id="priceFill"></div></div>
+          <input type="range" id="priceMin" min="100" max="5000" value="100" step="50"/>
+          <input type="range" id="priceMax" min="100" max="5000" value="5000" step="50"/>
+        </div>
+        <div class="price-presets">
+          <label class="f-opt"><input type="radio" name="pp" value="0-500" class="price-preset"/> Under ₹500</label>
+          <label class="f-opt"><input type="radio" name="pp" value="500-1000" class="price-preset"/> ₹500 – ₹1,000</label>
+          <label class="f-opt"><input type="radio" name="pp" value="1000-2000" class="price-preset"/> ₹1,000 – ₹3,000</label>
+          <label class="f-opt"><input type="radio" name="pp" value="2000-5000" class="price-preset"/> ₹3,000 – ₹8,000</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ratings -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-rating">
+        <span><i class="bi bi-star-fill fc-icon" style="color:#f59e0b"></i> CUSTOMER RATINGS</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-rating">
+        <label class="f-opt rating-opt"><input type="checkbox" value="4" class="rating-filter"/>
+          <span class="rating-badge">4 <i class="bi bi-star-fill"></i></span> &amp; above
+        </label>
+        <label class="f-opt rating-opt"><input type="checkbox" value="3" class="rating-filter"/>
+          <span class="rating-badge">3 <i class="bi bi-star-fill"></i></span> &amp; above
+        </label>
+      </div>
+    </div>
+
+    <!-- Discount -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-disc">
+        <span><i class="bi bi-percent fc-icon" style="color:#ef4444"></i> DISCOUNT</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-disc">
+        <label class="f-opt"><input type="radio" name="df" value="10" class="disc-filter"/> 10% and above</label>
+        <label class="f-opt"><input type="radio" name="df" value="20" class="disc-filter"/> 20% and above</label>
+        <label class="f-opt"><input type="radio" name="df" value="30" class="disc-filter"/> 30% and above</label>
+        <label class="f-opt"><input type="radio" name="df" value="50" class="disc-filter"/> 50% and above</label>
+        <label class="f-opt"><input type="radio" name="df" value="70" class="disc-filter"/> 70% and above</label>
+      </div>
+    </div>
+
+    <!-- Special Filters toggle -->
+    <div class="filter-block">
+      <div class="filter-block-header" data-toggle="f-special">
+        <span><i class="bi bi-lightning-fill fc-icon" style="color:#f59e0b"></i> SPECIAL FILTERS</span>
+        <i class="bi bi-chevron-up toggle-arrow"></i>
+      </div>
+      <div class="filter-body" id="f-special">
+        <div class="toggle-row">
+          <label class="toggle-lbl">New Arrivals Only</label>
+          <label class="tog-switch"><input type="checkbox" id="newArrToggle"/><span class="tog-sl"></span></label>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-lbl">Special Offers</label>
+          <label class="tog-switch"><input type="checkbox" id="offersToggle"/><span class="tog-sl"></span></label>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-lbl">Assured Quality</label>
+          <label class="tog-switch"><input type="checkbox" id="assuredToggle"/><span class="tog-sl"></span></label>
+        </div>
+      </div>
+    </div>
+
+  </aside><!-- /sidebar -->
+
+  <!-- ========== LISTING AREA ========== -->
+  <section class="listing-area">
+
+    <!-- Toolbar -->
+    <div class="listing-header">
+      <div class="listing-header-left">
+        <button class="filter-mob-btn" id="filterMobBtn">
+          <i class="bi bi-sliders"></i> Filters
+        </button>
+        <div class="listing-title">
+          Telpha<em>Vastra</em>
+          <span class="listing-count">(<span id="resultCount">0</span> items)</span>
+        </div>
+      </div>
+      <div class="listing-sort">
+        <span class="sort-lbl">Sort By</span>
+        <div class="sort-btns">
+          <button class="sort-btn active" data-sort="relevance">Relevance</button>
+          <button class="sort-btn" data-sort="price-asc">Price: Low to High</button>
+          <button class="sort-btn" data-sort="price-desc">Price: High to Low</button>
+          <button class="sort-btn" data-sort="rating">Popularity</button>
+          <button class="sort-btn" data-sort="newest">Newest First</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Promo strip -->
+    <div class="promo-strip">
+      <div class="promo-pill promo-red"><i class="bi bi-lightning-fill"></i> Flash Sale — Up to 80% Off!</div>
+      <div class="promo-pill promo-green"><i class="bi bi-truck"></i> Free Delivery above ₹499</div>
+      <div class="promo-pill promo-warm"><i class="bi bi-shield-check"></i> Assured Quality Guarantee</div>
+    </div>
+
+    <!-- Product grid -->
+    <div class="product-grid" id="productGrid"></div>
+
+    <!-- No results -->
+    <div class="no-results" id="noResults" style="display:none;">
+      <i class="bi bi-search"></i>
+      <h3>No results found</h3>
+      <p>Try adjusting your filters or search terms</p>
+      <button class="btn-primary" id="resetFiltersBtn">Reset Filters</button>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination" id="pagination" style="display:none;">
+      <button class="pg-prev" id="pagePrev"><i class="bi bi-chevron-left"></i> Previous</button>
+      <div class="pg-nums" id="pageNums"></div>
+      <button class="pg-next" id="pageNext">Next <i class="bi bi-chevron-right"></i></button>
+    </div>
+
+  </section><!-- /listing-area -->
+</div><!-- /shop-layout -->
+
+<!-- =============================================
+     QUICK VIEW MODAL
+============================================= -->
+<div class="qv-overlay" id="qvOverlay">
+  <div class="qv-modal">
+    <button class="qv-close" id="qvClose"><i class="bi bi-x-lg"></i></button>
+    <div class="qv-img-wrap">
+      <img id="qvImg" src="" alt=""/>
+      <div id="qvTopBadge"></div>
+    </div>
+    <div class="qv-info">
+      <div class="qv-brand" id="qvBrand"></div>
+      <div class="qv-title" id="qvTitle"></div>
+      <div class="qv-rating-row" id="qvRating"></div>
+      <div class="qv-price-row" id="qvPrice"></div>
+      <div class="qv-section-lbl">Select Size</div>
+      <div class="qv-sizes" id="qvSizes"></div>
+      <div class="qv-section-lbl">Color</div>
+      <div class="qv-colors" id="qvColors"></div>
+      <div class="qv-actions">
+        <button class="qv-cart-btn" id="qvCartBtn"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+        <button class="qv-wish-btn" id="qvWishBtn"><i class="bi bi-heart"></i> Wishlist</button>
+      </div>
+      <div class="qv-delivery">
+        <i class="bi bi-truck"></i> Free delivery on this order &nbsp;|&nbsp;
+        <i class="bi bi-arrow-return-left"></i> Easy 30-day returns
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================
+     WHEEL MODAL (kept from original)
+============================================= -->
+<div class="wov" id="wOv">
+  <div class="wmod">
+    <button class="cwh" onclick="closeW()"><i class="bi bi-x-lg"></i></button>
+    <h3>Spin &amp; Win!</h3>
+    <p>Spin to claim your exclusive TelphaVastra coupon</p>
+    <div style="position:relative;display:inline-block;margin-bottom:.5rem;">
+      <canvas id="wCv" width="220" height="220"></canvas>
+      <div class="wptr">▶</div>
+    </div><br/>
+    <button class="spinbtn" id="sBtn" onclick="doSpin()"><i class="bi bi-arrow-clockwise"></i> Spin Now!</button>
+    <div class="cres" id="cRes"></div>
+  </div>
+</div>
+
+<!-- =============================================
+     CART TOAST
+============================================= -->
+<div class="cart-toast" id="cartToast">
+  <i class="bi bi-check-circle-fill"></i>
+  <span id="cartToastMsg">Added to cart!</span>
+</div>
+
+<!-- =============================================
+     FOOTER (kept from original)
+============================================= -->
+<footer>
+  <div class="finn">  
+    <div class="frow">
+      <div>
+        <div class="fbrand">TelphaVastra<small>BY TELPHATECH LLP · PUNE</small></div>
+        <p class="fdesc">Handcrafted fashion for the modern Indian soul. Rooted in tradition, styled for today.</p>
+      </div>
+      <div class="fcon">
+        <a href="tel:+917559225557"><i class="bi bi-telephone-fill"></i> +91 75592 25557</a>
+        <a href="mailto:telphatech@gmail.com"><i class="bi bi-envelope-fill"></i> telphatech@gmail.com</a>
+        <a href="https://telphatech.com" target="_blank"><i class="bi bi-globe2"></i> telphatech.com</a>
+        <a href="#"><i class="bi bi-geo-alt-fill"></i> Pune, Maharashtra, India</a>
+      </div>
+      <div>
+        <div class="f-social-label">FOLLOW US</div>
+        <div class="fsoc">
+          <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" title="Pinterest"><i class="bi bi-pinterest"></i></a>
+          <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="fbtm">
+      <div>Crafted with <i class="bi bi-heart-fill fheart"></i> by TelphaTech LLP, Pune</div>
+      <div class="flinks">
+        <a href="#">Privacy</a><a href="#">Terms</a>
+        <a href="#">Shipping</a><a href="#">Returns</a>
+      </div>
+      <div>© 2026 TelphaTech LLP. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
